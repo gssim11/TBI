@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>외상성 뇌손상(TBI)의 모든 것</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #3b82f6, #1e40af);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+        .section-subtitle {
+            font-size: 1.125rem;
+            color: #4b5563;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 3rem auto;
+        }
+        .card {
+            background-color: white;
+            border-radius: 0.75rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            padding: 2rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .icon-bg {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1rem;
+        }
+        .bar-chart-bar {
+            transition: width 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header Section -->
+    <header class="bg-blue-700 text-white text-center py-20 px-4">
+        <h1 class="text-4xl md:text-6xl font-black mb-4 animate-fade-in-down">외상성뇌손상(traumatic brain injury, TBI)</h1>
+        <p class="text-lg md:text-xl max-w-3xl mx-auto">사고의 순간부터 회복의 여정까지, 복잡한 뇌 손상의 과정을 한눈에 이해하기</p>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-8">
+
+        <!-- Section 1: Definition -->
+        <section id="definition" class="py-16">
+            <div class="text-center">
+                 <h2 class="section-title"><span class="gradient-text">외상성 뇌손상(TBI)</span>이란?</h2>
+                 <p class="section-subtitle">외부의 물리적 충격으로 인해 뇌가 손상되어 기능에 장애가 발생하는 것을 의미합니다. 이는 선천적이거나 퇴행성 질환과는 구별됩니다.</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="card text-center">
+                    <div class="icon-bg bg-blue-100 mx-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10m ദു'M10 7a2 2 0 11-4 0 2 2 0 014 0zM12 10a2 2 0 11-4 0 2 2 0 014 0zM12 10a2 2 0 11-4 0 2 2 0 014 0zM12 10a2 2 0 11-4 0 2 2 0 014 0zM12 10a2 2 0 11-4 0 2 2 0 014 0z" /></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">의식 수준 저하</h3>
+                    <p class="text-gray-600">혼미하거나 혼수 상태에 빠질 수 있습니다.</p>
+                </div>
+                <div class="card text-center">
+                    <div class="icon-bg bg-green-100 mx-auto">
+                         <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" /></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">인지 기능 장애</h3>
+                    <p class="text-gray-600">기억력, 주의력, 판단력 등이 저하될 수 있습니다.</p>
+                </div>
+                <div class="card text-center">
+                    <div class="icon-bg bg-purple-100 mx-auto">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-purple-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M15 21a6 6 0 00-9-5.197M15 11a4 4 0 110-5.292" /></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">신체 기능 손상</h3>
+                    <p class="text-gray-600">마비, 보행 장애, 감각 이상 등이 나타날 수 있습니다.</p>
+                </div>
+                <div class="card text-center">
+                    <div class="icon-bg bg-yellow-100 mx-auto">
+                         <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-yellow-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">행동 및 감정 변화</h3>
+                    <p class="text-gray-600">성격 변화, 충동 조절의 어려움, 우울감 등을 겪을 수 있습니다.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section 2: Causes and Statistics -->
+        <section id="causes" class="py-16 bg-white rounded-xl shadow-lg">
+            <h2 class="section-title">주요 원인과 현황</h2>
+            <p class="section-subtitle">외상성 뇌손상은 누구에게나 일어날 수 있습니다. 주요 원인을 아는 것이 예방의 첫걸음입니다.</p>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="w-full">
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 rounded-full bg-red-500 text-white flex items-center justify-center font-bold mr-4 flex-shrink-0">1</div>
+                            <div>
+                                <h4 class="font-bold text-lg">낙상 (28%)</h4>
+                                <p class="text-gray-600">영유아와 노년층에서 가장 흔한 원인입니다.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center font-bold mr-4 flex-shrink-0">2</div>
+                            <div>
+                                <h4 class="font-bold text-lg">교통사고 (20%)</h4>
+                                <p class="text-gray-600">청장년층에서 높은 비율을 차지합니다.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 rounded-full bg-green-500 text-white flex items-center justify-center font-bold mr-4 flex-shrink-0">3</div>
+                            <div>
+                                <h4 class="font-bold text-lg">충돌/부딪힘 (19%)</h4>
+                                <p class="text-gray-600">스포츠 활동이나 일상생활 중 발생합니다.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                           <div class="w-10 h-10 rounded-full bg-yellow-500 text-white flex items-center justify-center font-bold mr-4 flex-shrink-0">4</div>
+                           <div>
+                                <h4 class="font-bold text-lg">폭행 (11%)</h4>
+                                <p class="text-gray-600">신체적 공격으로 인한 머리 손상입니다.</p>
+                            </div>
+                        </div>
+                         <div class="flex items-center">
+                           <div class="w-10 h-10 rounded-full bg-gray-500 text-white flex items-center justify-center font-bold mr-4 flex-shrink-0">5</div>
+                           <div>
+                                <h4 class="font-bold text-lg">기타 (22%)</h4>
+                                <p class="text-gray-600">그 외 다양한 원인이 있습니다.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-full flex flex-col justify-center space-y-3 p-4">
+                    <div class="flex items-center">
+                        <div class="w-24 text-sm font-semibold text-gray-700">낙상 (28%)</div>
+                        <div class="flex-1 bg-gray-200 rounded-full h-6">
+                            <div class="bg-red-500 h-6 rounded-full bar-chart-bar" style="width: 28%;"></div>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-24 text-sm font-semibold text-gray-700">교통사고 (20%)</div>
+                        <div class="flex-1 bg-gray-200 rounded-full h-6">
+                            <div class="bg-blue-500 h-6 rounded-full bar-chart-bar" style="width: 20%;"></div>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-24 text-sm font-semibold text-gray-700">충돌 (19%)</div>
+                        <div class="flex-1 bg-gray-200 rounded-full h-6">
+                            <div class="bg-green-500 h-6 rounded-full bar-chart-bar" style="width: 19%;"></div>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-24 text-sm font-semibold text-gray-700">폭행 (11%)</div>
+                        <div class="flex-1 bg-gray-200 rounded-full h-6">
+                            <div class="bg-yellow-500 h-6 rounded-full bar-chart-bar" style="width: 11%;"></div>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-24 text-sm font-semibold text-gray-700">기타 (22%)</div>
+                        <div class="flex-1 bg-gray-200 rounded-full h-6">
+                            <div class="bg-gray-500 h-6 rounded-full bar-chart-bar" style="width: 22%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Mechanism of Injury -->
+        <section id="mechanism" class="py-16">
+            <h2 class="section-title">뇌 손상은 어떻게 일어날까요?</h2>
+            <p class="section-subtitle">충격의 순간 발생하는 1차 손상과, 그 이후 시간차를 두고 나타나는 2차 손상으로 나뉩니다.</p>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Primary Injury -->
+                <div class="card">
+                    <h3 class="text-2xl font-bold mb-4 text-center text-blue-700">1차 손상 (Primary Injury)</h3>
+                    <p class="text-center mb-6">사고 충격과 함께 즉각적으로 발생하는 물리적 손상입니다.</p>
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="font-bold">타격/반대편 타격 손상 (Coup-Contrecoup)</h4>
+                            <p class="text-sm text-gray-600">충격 부위(Coup)와 그 반대편(Contrecoup)에 뇌가 두개골에 부딪히면서 발생하는 손상입니다.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">미만성 축삭 손상 (Diffuse Axonal Injury)</h4>
+                            <p class="text-sm text-gray-600">뇌가 회전하거나 뒤틀리는 힘에 의해 신경세포(축삭)들이 광범위하게 끊어지는 심각한 손상입니다.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">두개골 골절 (Skull Fracture)</h4>
+                            <p class="text-sm text-gray-600">두개골이 깨지는 것으로, 함몰 골절 시 뇌를 압박할 수 있습니다. '너구리 눈'이나 '배틀 징후(귀 뒤 멍)'는 두개골 기저부 골절의 신호일 수 있습니다.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Secondary Injury -->
+                <div class="card">
+                    <h3 class="text-2xl font-bold mb-4 text-center text-red-700">2차 손상 (Secondary Injury)</h3>
+                    <p class="text-center mb-6">1차 손상 후 수 시간에서 수일에 걸쳐 진행되는 추가적인 손상입니다.</p>
+                    <div class="relative border-l-2 border-red-200 pl-6 space-y-8">
+                        <div class="absolute w-4 h-4 bg-red-500 rounded-full -left-2 top-1"></div>
+                        <div>
+                            <h4 class="font-bold">뇌부종 및 뇌출혈</h4>
+                            <p class="text-sm text-gray-600">손상된 뇌가 붓고 출혈이 발생하여 한정된 공간인 두개골 내부의 압력(두개내압, ICP)이 상승합니다.</p>
+                        </div>
+                        <div class="absolute w-4 h-4 bg-red-500 rounded-full -left-2 top-24"></div>
+                        <div>
+                            <h4 class="font-bold">뇌 혈류 감소 및 저산소증</h4>
+                            <p class="text-sm text-gray-600">높아진 압력이 혈관을 눌러 뇌로 가는 혈액과 산소 공급을 방해합니다.</p>
+                        </div>
+                         <div class="absolute w-4 h-4 bg-red-500 rounded-full -left-2 top-48"></div>
+                        <div>
+                            <h4 class="font-bold">화학적 연쇄 반응</h4>
+                            <p class="text-sm text-gray-600">신경전달물질 과다 분비, 염증 반응 등이 일어나 주변의 건강했던 뇌세포까지 파괴됩니다.</p>
+                        </div>
+                    </div>
+                    <p class="mt-6 text-center font-semibold text-red-600">※ 급성기 치료의 핵심은 이 2차 손상을 최소화하는 것입니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Severity -->
+        <section id="severity" class="py-16 bg-blue-50 rounded-xl">
+             <h2 class="section-title">손상의 심각도 분류</h2>
+             <p class="section-subtitle">의식 수준을 평가하는 글래스고 혼수 척도(GCS)를 통해 손상의 중증도를 판단합니다.</p>
+             <div class="max-w-4xl mx-auto bg-white p-6 rounded-lg shadow-md">
+                 <h3 class="text-xl font-bold text-center mb-4">글래스고 혼수 척도 (Glasgow Coma Scale, GCS)</h3>
+                 <div class="grid md:grid-cols-3 gap-4 text-center">
+                     <div class="p-4 bg-blue-100 rounded">
+                         <h4 class="font-semibold">개안 반응 (E)</h4>
+                         <p>1~4점</p>
+                     </div>
+                     <div class="p-4 bg-green-100 rounded">
+                         <h4 class="font-semibold">언어 반응 (V)</h4>
+                         <p>1~5점</p>
+                     </div>
+                     <div class="p-4 bg-purple-100 rounded">
+                         <h4 class="font-semibold">운동 반응 (M)</h4>
+                         <p>1~6점</p>
+                     </div>
+                 </div>
+                 <p class="text-center mt-4 text-sm text-gray-600">세 항목의 점수를 합산하여 총 3~15점으로 평가합니다.</p>
+
+                 <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                     <div class="border-t-4 border-green-400 p-6 rounded-lg shadow-sm bg-gray-50">
+                         <h4 class="text-lg font-bold text-green-700">경증 (Mild)</h4>
+                         <p class="font-bold text-2xl my-2">GCS 13-15점</p>
+                         <p class="text-gray-600">흔히 '뇌진탕'에 해당하며, 가장 발생 빈도가 높습니다. 의식 소실이 없거나 일시적입니다.</p>
+                     </div>
+                     <div class="border-t-4 border-yellow-400 p-6 rounded-lg shadow-sm bg-gray-50">
+                         <h4 class="text-lg font-bold text-yellow-700">중등도 (Moderate)</h4>
+                         <p class="font-bold text-2xl my-2">GCS 9-12점</p>
+                         <p class="text-gray-600">1~24시간 정도의 의식 소실을 동반할 수 있으며, 신경학적 후유증이 남을 수 있습니다.</p>
+                     </div>
+                     <div class="border-t-4 border-red-400 p-6 rounded-lg shadow-sm bg-gray-50">
+                         <h4 class="text-lg font-bold text-red-700">중증 (Severe)</h4>
+                         <p class="font-bold text-2xl my-2">GCS 8점 이하</p>
+                         <p class="text-gray-600">장시간 의식 소실이 지속되며, 심각한 신체적, 인지적 장애가 남을 가능성이 높습니다.</p>
+                     </div>
+                 </div>
+             </div>
+        </section>
+
+        <!-- Section 5: Rehabilitation -->
+        <section id="rehabilitation" class="py-16">
+            <h2 class="section-title">회복을 향한 여정, 재활 치료</h2>
+            <p class="section-subtitle">환자의 인지 및 행동 회복 단계(란초 로스 아미고스 척도, LOCF)에 맞춰 체계적이고 개별화된 재활이 진행됩니다.</p>
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Early Stage -->
+                <div class="card">
+                    <h3 class="text-xl font-bold mb-3 text-blue-800">초기 단계 (LOCF I-III)</h3>
+                    <p class="font-semibold mb-3">무반응 ~ 국소적 반응</p>
+                    <p class="text-gray-600 mb-4">외부 자극에 반응이 거의 없거나 일관되지 않은 시기입니다.</p>
+                    <h4 class="font-bold mb-2">주요 목표</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>합병증 예방 (욕창, 관절 구축)</li>
+                        <li>의식 수준 향상을 위한 감각 자극</li>
+                        <li>관절 가동성 유지</li>
+                        <li>안정적인 자세 유지</li>
+                    </ul>
+                </div>
+                <!-- Middle Stage -->
+                <div class="card">
+                    <h3 class="text-xl font-bold mb-3 text-yellow-800">중기 단계 (LOCF IV-VI)</h3>
+                    <p class="font-semibold mb-3">혼란-불안 ~ 혼란-적절한 반응</p>
+                    <p class="text-gray-600 mb-4">혼란스러워하고 초조해하지만, 점차 외부 지시에 따를 수 있게 되는 시기입니다.</p>
+                     <h4 class="font-bold mb-2">주요 목표</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>안전한 환경 제공 및 행동 조절</li>
+                        <li>주의집중력 및 기억력 훈련</li>
+                        <li>기능적 움직임 훈련 (앉기, 서기)</li>
+                        <li>일상생활동작(ADL) 훈련 시작</li>
+                    </ul>
+                </div>
+                <!-- Late Stage -->
+                <div class="card">
+                    <h3 class="text-xl font-bold mb-3 text-green-800">후기 단계 (LOCF VII-X)</h3>
+                    <p class="font-semibold mb-3">자동적 반응 ~ 수정된 독립</p>
+                    <p class="text-gray-600 mb-4">혼란이 거의 없고 익숙한 환경에서 독립적인 활동이 가능해지는 시기입니다.</p>
+                     <h4 class="font-bold mb-2">주요 목표</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>고위 인지기능(판단력, 문제해결) 훈련</li>
+                        <li>일상생활 완전 독립 및 사회 적응 훈련</li>
+                        <li>이중 과제 훈련 (예: 걸으면서 대화하기)</li>
+                        <li>직업 재활 및 사회 복귀 준비</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section 6: Prevention -->
+        <section id="prevention" class="py-16 bg-gray-100">
+            <h2 class="section-title">최선은 예방입니다</h2>
+            <p class="section-subtitle">일상 속 작은 실천으로 외상성 뇌손상의 위험을 크게 줄일 수 있습니다.</p>
+            <div class="max-w-5xl mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow flex items-center">
+                    <div class="icon-bg bg-blue-100 flex-shrink-0 mr-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-blue-600" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z" clip-rule="evenodd" /></svg>
+                    </div>
+                    <div>
+                        <h4 class="font-bold">안전벨트 생활화</h4>
+                        <p class="text-sm text-gray-600">차량 탑승 시 항상 안전벨트를 착용하세요.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow flex items-center">
+                    <div class="icon-bg bg-green-100 flex-shrink-0 mr-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-green-600" viewBox="0 0 20 20" fill="currentColor"><path d="M10 2a5 5 0 00-5 5v2a2 2 0 00-2 2v5a2 2 0 002 2h10a2 2 0 002-2v-5a2 2 0 00-2-2V7a5 5 0 00-5-5zm0 16a3 3 0 110-6 3 3 0 010 6z" /></svg>
+                    </div>
+                    <div>
+                        <h4 class="font-bold">보호 장비 착용</h4>
+                        <p class="text-sm text-gray-600">자전거, 킥보드, 오토바이 탑승 시 헬멧은 필수입니다.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow flex items-center">
+                    <div class="icon-bg bg-red-100 flex-shrink-0 mr-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-red-600" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd" /></svg>
+                    </div>
+                    <div>
+                        <h4 class="font-bold">음주 운전 금지</h4>
+                        <p class="text-sm text-gray-600">음주 후에는 절대 운전대를 잡지 마세요.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow flex items-center">
+                    <div class="icon-bg bg-purple-100 flex-shrink-0 mr-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-purple-600" viewBox="0 0 20 20" fill="currentColor"><path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z" /></svg>
+                    </div>
+                    <div>
+                        <h4 class="font-bold">낙상 방지 환경 조성</h4>
+                        <p class="text-sm text-gray-600">노인과 아동의 생활 공간에 미끄럼 방지 매트, 안전 손잡이 등을 설치하세요.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto text-center">
+            <p>안산대학교 물리치료학과 심경섭 교수</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
